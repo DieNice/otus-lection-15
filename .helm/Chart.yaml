@@ -1,0 +1,12 @@
+apiVersion: v2
+name: lection-15 
+version: 0.0.1 
+description: Test project for lection-15 
+keywords:
+  - lection-15 
+sources:
+  - https://github.com/DieNice/otus-lection-15
+maintainers:
+  - name: DieNice 
+    email: DailyPlanning@bk.ru 
+appVersion: 0.0.3 
