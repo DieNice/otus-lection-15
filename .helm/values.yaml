@@ -1,0 +1,15 @@
+app:
+  name: lection-15-app
+replicaCount: 2
+image:
+  repository: dienice/lection-15-app
+  tag: 0.0.3
+ingress:
+  host: arch.homework
+db:
+  host: my-postgres-postgresql
+  name: mydb
+  port: 5432
+secret:
+  user: myuser
+  password: mypassword
